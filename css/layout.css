@@ -1,0 +1,43 @@
+html,
+body {
+  overflow: hidden;
+  background: #05070b;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.game-shell {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.start-button {
+  position: absolute;
+  z-index: 2;
+  min-width: 180px;
+  padding: 16px 24px;
+  border: 2px solid rgba(255, 247, 207, 0.76);
+  border-radius: 999px;
+  color: #fff7cf;
+  background: rgba(5, 7, 11, 0.72);
+  box-shadow: 0 0 28px rgba(255, 247, 207, 0.22), inset 0 0 18px rgba(114, 247, 208, 0.12);
+  font: 800 18px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  letter-spacing: 0;
+  cursor: pointer;
+}
+
+.start-button:hover,
+.start-button:focus-visible {
+  border-color: #fff7cf;
+  background: rgba(18, 26, 35, 0.86);
+  outline: none;
+}
+
+.start-button.is-hidden {
+  display: none;
+}
